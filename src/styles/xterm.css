@@ -1,0 +1,14 @@
+.xterm {
+    background-color: transparent !important;
+    padding: 1rem;
+}
+
+.xterm-viewport {
+    background-color: transparent !important;
+}
+
+.terminal-container {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}

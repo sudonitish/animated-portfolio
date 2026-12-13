@@ -1,0 +1,23 @@
+export const terminalTheme = {
+  background: '#0f172a',
+  foreground: '#e2e8f0',
+  cursor: '#10b981',
+  cursorAccent: '#10b981',
+  selection: 'rgba(16, 185, 129, 0.3)',
+  black: '#1e293b',
+  red: '#ef4444',
+  green: '#10b981',
+  yellow: '#f59e0b',
+  blue: '#3b82f6',
+  magenta: '#8b5cf6',
+  cyan: '#06b6d4',
+  white: '#f1f5f9',
+  brightBlack: '#475569',
+  brightRed: '#f87171',
+  brightGreen: '#34d399',
+  brightYellow: '#fbbf24',
+  brightBlue: '#60a5fa',
+  brightMagenta: '#a78bfa',
+  brightCyan: '#22d3ee',
+  brightWhite: '#ffffff'
+};
